@@ -1,20 +1,16 @@
-## Hi there! I'm Maryna, a passionate web developer with a love for creating solutions to complex problems.
+## Hi there! I'm Maryna, a passionate full stack developer with a love for creating solutions to complex problems.
 
 ## ✨ Highlighted Projects
 
-- [Apple E-commerce](https://github.com/AvramenkoMarina/phone_catalog)
+- [Backend E-commerce](https://github.com/AvramenkoMarina/E-Commerce)
 - [Food-del App](https://github.com/AvramenkoMarina/food-del)
-- [Landing Page Sushiman](https://github.com/AvramenkoMarina/Sushiman)
-- [Landing Page VirtualR](https://github.com/AvramenkoMarina/VirtualR)
-- [App-weather](https://github.com/AvramenkoMarina/weather_react)
-- [IMDb clone](https://github.com/AvramenkoMarina/imdb-next)
-- [2048 Game](https://github.com/AvramenkoMarina/2048_game)
+
 
 ## 🔥 Skills
 
 - JavaScript (ES6+), TypeScript
 - React, Next.js
-- Node.js, Express.js
+- Node.js, Express.js, Nest.js
 - HTML5, CSS3, SCSS, Tailwind CSS
 - Material UI
 - Redux Toolkit, React Router
